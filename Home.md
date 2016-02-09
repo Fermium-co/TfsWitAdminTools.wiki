@@ -1,4 +1,3 @@
-[[https://github.com/Fermium-co/TfsWitAdminTools/blob/master/TfsWitAdminTools/Resources/TfsWitAdminTools.ico|alt=icon]]
 # TfsWitAdminTools
 # Overview
 A handy tools for TFS process template administration which can be used instead of "WITAdmin.exe" and "team explorer process editor".
