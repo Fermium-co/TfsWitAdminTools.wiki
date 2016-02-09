@@ -1,4 +1,4 @@
-![](<a href="http://tinypic.com?ref=v77cyc" target="_blank"><img src="http://i67.tinypic.com/v77cyc.png" border="0" alt="Image and video hosting by TinyPic"></a>)
+![](http://img4.imagetitan.com/img.php?image=13_tfswitadmintools.png)
 # TfsWitAdminTools
 # Overview
 A handy tools for TFS process template administration which can be used instead of "WITAdmin.exe" and "team explorer process editor".
